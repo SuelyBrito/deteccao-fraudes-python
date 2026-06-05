@@ -102,10 +102,7 @@ O SHAP permite:
 ### Curva ROC
 <img width="741" height="591" alt="curvaroc" src="https://github.com/user-attachments/assets/efc39a75-1abb-432d-94f3-a046b296e18f" />
 
-<img width="768" height="597" alt="roc_logistic_regression" src="https://github.com/user-attachments/assets/b9b199a8-4623-45cb-843e-d2672bf11996" />
-
-
-### Precision-Recall Curve
+### Precision Recall Curve
 
 <img width="739" height="544" alt="precision_recall_curves" src="https://github.com/user-attachments/assets/e2c272cb-1780-4deb-9c0a-91a9c23d2203" />
 
@@ -120,6 +117,7 @@ O SHAP permite:
 <img width="1296" height="639" alt="mean(shape value)" src="https://github.com/user-attachments/assets/32827e32-13d8-49d0-9114-54673ce2a61a" />
 
 ### Figura 2 - Gráfico de importância global das características utilizando SHAP. O valor médio absoluto de SHAP mede a magnitude da contribuição de cada variável para as previsões do modelo, independentemente da direção do efeito. Variáveis com maiores valores apresentam maior influência na classificação de transações fraudulentas.
+
 ---
 
 ## ▶️ Como Executar
@@ -143,13 +141,14 @@ python deteccao_fraudes_cartao_credito.py
 ```text
 deteccao-fraudes-python/
 │
-├── credit_card_fraud_detection.py
+├── deteccao_fraudes_cartao_credito.py
 ├── README.md
 ├── requirements.txt
 ├── images/
 │   ├── roc_curve.png
-│   ├── precision_recall_curve.png
-│   └── shap_summary.png
+|   ├── precision_recall_curve.png 
+│   ├── shap_sumary.png
+│   
 ```
 
 ---
